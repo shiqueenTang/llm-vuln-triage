@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "LLM agent that triages Semgrep and pip-audit findings with RAG over CWE, CVE, EPSS and KEV data, using MCP tools."
 requires-python = ">=3.11"
 dependencies = [
-    "mcp>=1.10",
+    "mcp>=1.10,<2",  # mcp 2.x renamed FastMCP and changed the client API
     "pydantic>=2.7",
     "ollama>=0.4",
     "sqlite-vec>=0.1.6",
