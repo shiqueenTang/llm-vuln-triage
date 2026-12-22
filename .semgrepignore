@@ -1,0 +1,4 @@
+# Scan everything under targets/, including tests (semgrep skips tests/ by default).
+.venv/
+data/
+results/

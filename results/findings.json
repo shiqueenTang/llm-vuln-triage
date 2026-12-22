@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "SG:scripts/maintenance.py:14",
+    "source": "semgrep",
+    "path": "scripts/maintenance.py",
+    "line": 14,
+    "end_line": 14,
+    "rule_ids": [
+      "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true"
+    ],
+    "messages": [
+      "Detected subprocess function 'run' without a static string. If this data can be controlled by a malicious actor, it may be an instance of command injection. Audit the use of this call to ensure it is not controllable by an external resource. You may consider using 'shlex.escape()'.",
+      "Found 'subprocess' function 'run' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-78"
+    ],
+    "confidence": [
+      "LOW",
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:scripts/maintenance.py:19",
+    "source": "semgrep",
+    "path": "scripts/maintenance.py",
+    "line": 19,
+    "end_line": 19,
+    "rule_ids": [
+      "python.lang.security.audit.eval-detected.eval-detected"
+    ],
+    "messages": [
+      "Detected the use of eval(). eval() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-95"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:49",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 49,
+    "end_line": 49,
+    "rule_ids": [
+      "python.django.security.injection.raw-html-format.raw-html-format",
+      "python.flask.security.injection.raw-html-concat.raw-html-format"
+    ],
+    "messages": [
+      "Detected user input flowing into a manually constructed HTML string. You may be accidentally bypassing secure methods of rendering HTML by manually constructing HTML and this could create a cross-site scripting vulnerability, which could let attackers steal sensitive user data. To be sure this is safe, check that the HTML is rendered safely. Otherwise, use templates (`django.shortcuts.render`) which will safely render HTML instead.",
+      "Detected user input flowing into a manually constructed HTML string. You may be accidentally bypassing secure methods of rendering HTML by manually constructing HTML and this could create a cross-site scripting vulnerability, which could let attackers steal sensitive user data. To be sure this is safe, check that the HTML is rendered safely. Otherwise, use templates (`flask.render_template`) which will safely render HTML instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-79"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:50",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 50,
+    "end_line": 50,
+    "rule_ids": [
+      "python.flask.security.audit.render-template-string.render-template-string"
+    ],
+    "messages": [
+      "Found a template created with string formatting. This is susceptible to server-side template injection and cross-site scripting attacks."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-96"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:68",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 68,
+    "end_line": 68,
+    "rule_ids": [
+      "python.flask.security.audit.xss.make-response-with-unknown-content.make-response-with-unknown-content",
+      "python.django.security.injection.raw-html-format.raw-html-format",
+      "python.flask.security.injection.raw-html-concat.raw-html-format"
+    ],
+    "messages": [
+      "Be careful with `flask.make_response()`. If this response is rendered onto a webpage, this could create a cross-site scripting (XSS) vulnerability. `flask.make_response()` will not autoescape HTML. If you are rendering HTML, write your HTML in a template file and use `flask.render_template()` which will take care of escaping. If you are returning data from an API, consider using `flask.jsonify()`.",
+      "Detected user input flowing into a manually constructed HTML string. You may be accidentally bypassing secure methods of rendering HTML by manually constructing HTML and this could create a cross-site scripting vulnerability, which could let attackers steal sensitive user data. To be sure this is safe, check that the HTML is rendered safely. Otherwise, use templates (`django.shortcuts.render`) which will safely render HTML instead.",
+      "Detected user input flowing into a manually constructed HTML string. You may be accidentally bypassing secure methods of rendering HTML by manually constructing HTML and this could create a cross-site scripting vulnerability, which could let attackers steal sensitive user data. To be sure this is safe, check that the HTML is rendered safely. Otherwise, use templates (`flask.render_template`) which will safely render HTML instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-79"
+    ],
+    "confidence": [
+      "LOW",
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:73",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 73,
+    "end_line": 74,
+    "rule_ids": [
+      "python.flask.security.open-redirect.open-redirect"
+    ],
+    "messages": [
+      "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's host name. See the references for more information."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-601"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:81",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 81,
+    "end_line": 81,
+    "rule_ids": [
+      "rules.flask-send-file-user-path"
+    ],
+    "messages": [
+      "send_file() gets a path built from request data. A name like ../../etc/passwd can read files outside the intended folder."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-22"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:88",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 88,
+    "end_line": 88,
+    "rule_ids": [
+      "rules.flask-send-file-user-path"
+    ],
+    "messages": [
+      "send_file() gets a path built from request data. A name like ../../etc/passwd can read files outside the intended folder."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-22"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:128",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 128,
+    "end_line": 129,
+    "rule_ids": [
+      "python.django.security.injection.code.user-eval.user-eval"
+    ],
+    "messages": [
+      "Found user data in a call to 'eval'. This is extremely dangerous because it can enable an attacker to execute arbitrary remote code on the system. Instead, refactor your code to not use 'eval' and instead use a safe library for the specific functionality you need."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-95"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/app.py:129",
+    "source": "semgrep",
+    "path": "stockroom/app.py",
+    "line": 129,
+    "end_line": 129,
+    "rule_ids": [
+      "python.flask.security.injection.user-eval.eval-injection",
+      "python.lang.security.audit.eval-detected.eval-detected"
+    ],
+    "messages": [
+      "Detected user data flowing into eval. This is code injection and should be avoided.",
+      "Detected the use of eval(). eval() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-95"
+    ],
+    "confidence": [
+      "MEDIUM",
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/auth.py:8",
+    "source": "semgrep",
+    "path": "stockroom/auth.py",
+    "line": 8,
+    "end_line": 8,
+    "rule_ids": [
+      "rules.hardcoded-credential-constant"
+    ],
+    "messages": [
+      "A string literal is assigned to a name that looks like a credential (ADMIN_API_TOKEN). Load secrets from the environment or a secret store instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-798"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/auth.py:12",
+    "source": "semgrep",
+    "path": "stockroom/auth.py",
+    "line": 12,
+    "end_line": 12,
+    "rule_ids": [
+      "python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5",
+      "python.lang.security.audit.md5-used-as-password.md5-used-as-password"
+    ],
+    "messages": [
+      "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "It looks like MD5 is used as a password hash. MD5 is not considered a secure password hash because it can be cracked by an attacker in a short amount of time. Use a suitable password hashing function such as scrypt. You can use `hashlib.scrypt`."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-327"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/cache.py:11",
+    "source": "semgrep",
+    "path": "stockroom/cache.py",
+    "line": 11,
+    "end_line": 11,
+    "rule_ids": [
+      "python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5"
+    ],
+    "messages": [
+      "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-327"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/cache.py:15",
+    "source": "semgrep",
+    "path": "stockroom/cache.py",
+    "line": 15,
+    "end_line": 15,
+    "rule_ids": [
+      "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1"
+    ],
+    "messages": [
+      "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-327"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/cache.py:21",
+    "source": "semgrep",
+    "path": "stockroom/cache.py",
+    "line": 21,
+    "end_line": 21,
+    "rule_ids": [
+      "python.lang.security.deserialization.pickle.avoid-pickle"
+    ],
+    "messages": [
+      "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-502"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/config.py:6",
+    "source": "semgrep",
+    "path": "stockroom/config.py",
+    "line": 6,
+    "end_line": 6,
+    "rule_ids": [
+      "rules.hardcoded-credential-constant"
+    ],
+    "messages": [
+      "A string literal is assigned to a name that looks like a credential (SECRET_KEY). Load secrets from the environment or a secret store instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-798"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/db.py:25",
+    "source": "semgrep",
+    "path": "stockroom/db.py",
+    "line": 25,
+    "end_line": 25,
+    "rule_ids": [
+      "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query"
+    ],
+    "messages": [
+      "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-89"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/db.py:38",
+    "source": "semgrep",
+    "path": "stockroom/db.py",
+    "line": 38,
+    "end_line": 38,
+    "rule_ids": [
+      "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query"
+    ],
+    "messages": [
+      "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-89"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/db.py:45",
+    "source": "semgrep",
+    "path": "stockroom/db.py",
+    "line": 45,
+    "end_line": 45,
+    "rule_ids": [
+      "python.lang.security.audit.formatted-sql-query.formatted-sql-query",
+      "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query"
+    ],
+    "messages": [
+      "Detected possible formatted SQL query. Use parameterized queries instead.",
+      "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-89"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/db.py:52",
+    "source": "semgrep",
+    "path": "stockroom/db.py",
+    "line": 52,
+    "end_line": 52,
+    "rule_ids": [
+      "python.lang.security.audit.formatted-sql-query.formatted-sql-query",
+      "python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query"
+    ],
+    "messages": [
+      "Detected possible formatted SQL query. Use parameterized queries instead.",
+      "Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL Expression Language or Schema Definition Language. In most cases, SQLAlchemy ORM will be a better option."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-89"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/integrations.py:10",
+    "source": "semgrep",
+    "path": "stockroom/integrations.py",
+    "line": 10,
+    "end_line": 10,
+    "rule_ids": [
+      "rules.requests-non-literal-url"
+    ],
+    "messages": [
+      "An HTTP request goes to a URL that is not a string literal. If the URL comes from a user, the server can be made to call internal services (SSRF)."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-918"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/integrations.py:16",
+    "source": "semgrep",
+    "path": "stockroom/integrations.py",
+    "line": 16,
+    "end_line": 22,
+    "rule_ids": [
+      "python.requests.security.disabled-cert-validation.disabled-cert-validation"
+    ],
+    "messages": [
+      "Certificate verification has been explicitly disabled. This permits insecure connections to insecure servers. Re-enable certification validation."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-295"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/jobs.py:9",
+    "source": "semgrep",
+    "path": "stockroom/jobs.py",
+    "line": 9,
+    "end_line": 9,
+    "rule_ids": [
+      "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true"
+    ],
+    "messages": [
+      "Detected subprocess function 'check_output' without a static string. If this data can be controlled by a malicious actor, it may be an instance of command injection. Audit the use of this call to ensure it is not controllable by an external resource. You may consider using 'shlex.escape()'.",
+      "Found 'subprocess' function 'check_output' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-78"
+    ],
+    "confidence": [
+      "LOW",
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/jobs.py:21",
+    "source": "semgrep",
+    "path": "stockroom/jobs.py",
+    "line": 21,
+    "end_line": 21,
+    "rule_ids": [
+      "python.lang.security.audit.dangerous-system-call-audit.dangerous-system-call-audit"
+    ],
+    "messages": [
+      "Found dynamic content used in a system call. This is dangerous if external data can reach this function call because it allows a malicious actor to execute commands. Use the 'subprocess' module instead, which is easier to use without accidentally exposing a command injection vulnerability."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-78"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/jobs.py:33",
+    "source": "semgrep",
+    "path": "stockroom/jobs.py",
+    "line": 33,
+    "end_line": 33,
+    "rule_ids": [
+      "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "python.lang.security.audit.subprocess-shell-true.subprocess-shell-true"
+    ],
+    "messages": [
+      "Detected subprocess function 'run' without a static string. If this data can be controlled by a malicious actor, it may be an instance of command injection. Audit the use of this call to ensure it is not controllable by an external resource. You may consider using 'shlex.escape()'.",
+      "Found 'subprocess' function 'run' with 'shell=True'. This is dangerous because this call will spawn the command using a shell process. Doing so propagates current shell settings and variables, which makes it much easier for a malicious actor to execute commands. Use 'shell=False' instead."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-78"
+    ],
+    "confidence": [
+      "LOW",
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/legacy_import.py:7",
+    "source": "semgrep",
+    "path": "stockroom/legacy_import.py",
+    "line": 7,
+    "end_line": 7,
+    "rule_ids": [
+      "python.lang.security.use-defused-xml.use-defused-xml"
+    ],
+    "messages": [
+      "The Python documentation recommends using `defusedxml` instead of `xml` because the native Python `xml` library is vulnerable to XML External Entity (XXE) attacks. These attacks can leak confidential data and \"XML bombs\" can cause denial of service."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-611"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/legacy_import.py:14",
+    "source": "semgrep",
+    "path": "stockroom/legacy_import.py",
+    "line": 14,
+    "end_line": 14,
+    "rule_ids": [
+      "python.lang.security.use-defused-xml-parse.use-defused-xml-parse"
+    ],
+    "messages": [
+      "The native Python `xml` library is vulnerable to XML External Entity (XXE) attacks. These attacks can leak confidential data and \"XML bombs\" can cause denial of service. Do not use this library to parse untrusted input. Instead the Python documentation recommends using `defusedxml`."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-611"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:stockroom/notes.py:8",
+    "source": "semgrep",
+    "path": "stockroom/notes.py",
+    "line": 8,
+    "end_line": 8,
+    "rule_ids": [
+      "python.flask.security.xss.audit.direct-use-of-jinja2.direct-use-of-jinja2"
+    ],
+    "messages": [
+      "Detected direct use of jinja2. If not done properly, this may bypass HTML escaping which opens up the application to cross-site scripting (XSS) vulnerabilities. Prefer using the Flask method 'render_template()' and templates with a '.html' extension in order to prevent XSS."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-79"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/notes.py:19",
+    "source": "semgrep",
+    "path": "stockroom/notes.py",
+    "line": 19,
+    "end_line": 19,
+    "rule_ids": [
+      "python.flask.security.xss.audit.explicit-unescape-with-markup.explicit-unescape-with-markup"
+    ],
+    "messages": [
+      "Detected explicitly unescaped content using 'Markup()'. This permits the unescaped data to include unescaped HTML which could result in cross-site scripting. Ensure this data is not externally controlled, or consider rewriting to not use 'Markup()'."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-79"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/serialization.py:10",
+    "source": "semgrep",
+    "path": "stockroom/serialization.py",
+    "line": 10,
+    "end_line": 10,
+    "rule_ids": [
+      "python.lang.security.deserialization.pickle.avoid-pickle"
+    ],
+    "messages": [
+      "Avoid using `pickle`, which is known to lead to code execution vulnerabilities. When unpickling, the serialized data could be manipulated to run arbitrary code. Instead, consider serializing the relevant data as JSON or a similar text-based serialization format."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-502"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:stockroom/serialization.py:15",
+    "source": "semgrep",
+    "path": "stockroom/serialization.py",
+    "line": 15,
+    "end_line": 15,
+    "rule_ids": [
+      "rules.yaml-load-full-loader"
+    ],
+    "messages": [
+      "yaml.load() with FullLoader (or yaml.full_load) can build arbitrary Python objects in PyYAML < 5.4. Use yaml.safe_load() for untrusted input."
+    ],
+    "severity": "ERROR",
+    "scanner_cwe": [
+      "CWE-502"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "SG:tests/test_auth.py:4",
+    "source": "semgrep",
+    "path": "tests/test_auth.py",
+    "line": 4,
+    "end_line": 4,
+    "rule_ids": [
+      "rules.hardcoded-credential-constant"
+    ],
+    "messages": [
+      "A string literal is assigned to a name that looks like a credential (TEST_PASSWORD). Load secrets from the environment or a secret store instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-798"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:tests/test_auth.py:5",
+    "source": "semgrep",
+    "path": "tests/test_auth.py",
+    "line": 5,
+    "end_line": 5,
+    "rule_ids": [
+      "rules.hardcoded-credential-constant"
+    ],
+    "messages": [
+      "A string literal is assigned to a name that looks like a credential (FAKE_TOKEN). Load secrets from the environment or a secret store instead."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-798"
+    ],
+    "confidence": [
+      "LOW"
+    ]
+  },
+  {
+    "id": "SG:tests/test_auth.py:9",
+    "source": "semgrep",
+    "path": "tests/test_auth.py",
+    "line": 9,
+    "end_line": 9,
+    "rule_ids": [
+      "python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5",
+      "python.lang.security.audit.md5-used-as-password.md5-used-as-password"
+    ],
+    "messages": [
+      "Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead.",
+      "It looks like MD5 is used as a password hash. MD5 is not considered a secure password hash because it can be cracked by an attacker in a short amount of time. Use a suitable password hashing function such as scrypt. You can use `hashlib.scrypt`."
+    ],
+    "severity": "WARNING",
+    "scanner_cwe": [
+      "CWE-327"
+    ],
+    "confidence": [
+      "MEDIUM"
+    ]
+  },
+  {
+    "id": "DEP:flask:PYSEC-2018-66",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 3,
+    "end_line": 3,
+    "package": "flask",
+    "version": "0.12.2",
+    "advisory_id": "PYSEC-2018-66",
+    "aliases": [
+      "CVE-2018-1000656",
+      "GHSA-562c-5r94-xh97"
+    ],
+    "fix_versions": [
+      "0.12.3"
+    ],
+    "description": "Flask is vulnerable to Denial of Service via incorrect encoding of JSON data",
+    "cves": [
+      "CVE-2018-1000656"
+    ]
+  },
+  {
+    "id": "DEP:flask:PYSEC-2019-179",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 3,
+    "end_line": 3,
+    "package": "flask",
+    "version": "0.12.2",
+    "advisory_id": "PYSEC-2019-179",
+    "aliases": [
+      "CVE-2019-1010083",
+      "GHSA-5wv5-4vpf-pj6m"
+    ],
+    "fix_versions": [
+      "1.0"
+    ],
+    "description": "Pallets Project Flask is vulnerable to Denial of Service via Unexpected memory usage",
+    "cves": [
+      "CVE-2019-1010083"
+    ]
+  },
+  {
+    "id": "DEP:flask:PYSEC-2023-62",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 3,
+    "end_line": 3,
+    "package": "flask",
+    "version": "0.12.2",
+    "advisory_id": "PYSEC-2023-62",
+    "aliases": [
+      "CVE-2023-30861",
+      "GHSA-m2qf-hxjv-5gpq"
+    ],
+    "fix_versions": [
+      "2.2.5",
+      "2.3.2"
+    ],
+    "description": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
+    "cves": [
+      "CVE-2023-30861"
+    ]
+  },
+  {
+    "id": "DEP:flask:PYSEC-2026-2151",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 3,
+    "end_line": 3,
+    "package": "flask",
+    "version": "0.12.2",
+    "advisory_id": "PYSEC-2026-2151",
+    "aliases": [
+      "CVE-2026-27205",
+      "GHSA-68rp-wp8r-4726"
+    ],
+    "fix_versions": [
+      "3.1.3"
+    ],
+    "description": "Flask session does not add `Vary: Cookie` header when accessed in some ways",
+    "cves": [
+      "CVE-2026-27205"
+    ]
+  },
+  {
+    "id": "DEP:gunicorn:PYSEC-2026-1433",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 9,
+    "end_line": 9,
+    "package": "gunicorn",
+    "version": "19.9.0",
+    "advisory_id": "PYSEC-2026-1433",
+    "aliases": [
+      "CVE-2024-6827",
+      "GHSA-hc5x-x2vx-497g"
+    ],
+    "fix_versions": [
+      "22.0.0"
+    ],
+    "description": "Gunicorn HTTP Request/Response Smuggling vulnerability",
+    "cves": [
+      "CVE-2024-6827"
+    ]
+  },
+  {
+    "id": "DEP:gunicorn:PYSEC-2026-1434",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 9,
+    "end_line": 9,
+    "package": "gunicorn",
+    "version": "19.9.0",
+    "advisory_id": "PYSEC-2026-1434",
+    "aliases": [
+      "CVE-2024-1135",
+      "GHSA-w3h3-4rj7-4ph4"
+    ],
+    "fix_versions": [
+      "22.0.0"
+    ],
+    "description": "Request smuggling leading to endpoint restriction bypass in Gunicorn",
+    "cves": [
+      "CVE-2024-1135"
+    ]
+  },
+  {
+    "id": "DEP:jinja2:PYSEC-2019-217",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 5,
+    "end_line": 5,
+    "package": "jinja2",
+    "version": "2.10",
+    "advisory_id": "PYSEC-2019-217",
+    "aliases": [
+      "CVE-2019-10906",
+      "GHSA-462w-v97r-4m45"
+    ],
+    "fix_versions": [
+      "2.10.1"
+    ],
+    "description": "Jinja2 sandbox escape via string formatting",
+    "cves": [
+      "CVE-2019-10906"
+    ]
+  },
+  {
+    "id": "DEP:jinja2:PYSEC-2021-66",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 5,
+    "end_line": 5,
+    "package": "jinja2",
+    "version": "2.10",
+    "advisory_id": "PYSEC-2021-66",
+    "aliases": [
+      "CVE-2020-28493",
+      "GHSA-g3rq-g295-4j3m",
+      "SNYK-PYTHON-JINJA2-1012994"
+    ],
+    "fix_versions": [
+      "2.11.3"
+    ],
+    "description": "Regular Expression Denial of Service (ReDoS) in Jinja2",
+    "cves": [
+      "CVE-2020-28493"
+    ]
+  },
+  {
+    "id": "DEP:jinja2:PYSEC-2026-1471",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 5,
+    "end_line": 5,
+    "package": "jinja2",
+    "version": "2.10",
+    "advisory_id": "PYSEC-2026-1471",
+    "aliases": [
+      "CVE-2025-27516",
+      "GHSA-cpwx-vrp4-4pq7"
+    ],
+    "fix_versions": [
+      "3.1.6"
+    ],
+    "description": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method",
+    "cves": [
+      "CVE-2025-27516"
+    ]
+  },
+  {
+    "id": "DEP:jinja2:PYSEC-2026-1473",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 5,
+    "end_line": 5,
+    "package": "jinja2",
+    "version": "2.10",
+    "advisory_id": "PYSEC-2026-1473",
+    "aliases": [
+      "CVE-2024-22195",
+      "GHSA-h5c8-rqwp-cp95"
+    ],
+    "fix_versions": [
+      "3.1.3"
+    ],
+    "description": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+    "cves": [
+      "CVE-2024-22195"
+    ]
+  },
+  {
+    "id": "DEP:jinja2:PYSEC-2026-1474",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 5,
+    "end_line": 5,
+    "package": "jinja2",
+    "version": "2.10",
+    "advisory_id": "PYSEC-2026-1474",
+    "aliases": [
+      "CVE-2024-34064",
+      "GHSA-h75v-3vvj-5mfj"
+    ],
+    "fix_versions": [
+      "3.1.4"
+    ],
+    "description": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+    "cves": [
+      "CVE-2024-34064"
+    ]
+  },
+  {
+    "id": "DEP:jinja2:PYSEC-2026-1475",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 5,
+    "end_line": 5,
+    "package": "jinja2",
+    "version": "2.10",
+    "advisory_id": "PYSEC-2026-1475",
+    "aliases": [
+      "CVE-2024-56326",
+      "GHSA-q2x7-8rv6-6q7h"
+    ],
+    "fix_versions": [
+      "3.1.5"
+    ],
+    "description": "Jinja has a sandbox breakout through indirect reference to format method",
+    "cves": [
+      "CVE-2024-56326"
+    ]
+  },
+  {
+    "id": "DEP:lxml:PYSEC-2021-19",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 8,
+    "end_line": 8,
+    "package": "lxml",
+    "version": "4.6.2",
+    "advisory_id": "PYSEC-2021-19",
+    "aliases": [
+      "CVE-2021-28957",
+      "GHSA-jq4v-f5q6-mjqq"
+    ],
+    "fix_versions": [
+      "4.6.3"
+    ],
+    "description": "lxml vulnerable to Cross-Site Scripting",
+    "cves": [
+      "CVE-2021-28957"
+    ]
+  },
+  {
+    "id": "DEP:lxml:PYSEC-2021-852",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 8,
+    "end_line": 8,
+    "package": "lxml",
+    "version": "4.6.2",
+    "advisory_id": "PYSEC-2021-852",
+    "aliases": [
+      "CVE-2021-43818",
+      "GHSA-55x5-fj6c-h6m8"
+    ],
+    "fix_versions": [
+      "4.6.5"
+    ],
+    "description": "lxml's HTML Cleaner allows crafted and SVG embedded scripts to pass through",
+    "cves": [
+      "CVE-2021-43818"
+    ]
+  },
+  {
+    "id": "DEP:lxml:PYSEC-2022-230",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 8,
+    "end_line": 8,
+    "package": "lxml",
+    "version": "4.6.2",
+    "advisory_id": "PYSEC-2022-230",
+    "aliases": [
+      "CVE-2022-2309",
+      "GHSA-wrxv-2j5q-m38w"
+    ],
+    "fix_versions": [
+      "4.9.1"
+    ],
+    "description": "lxml NULL Pointer Dereference allows attackers to cause a denial of service",
+    "cves": [
+      "CVE-2022-2309"
+    ]
+  },
+  {
+    "id": "DEP:lxml:PYSEC-2026-87",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 8,
+    "end_line": 8,
+    "package": "lxml",
+    "version": "4.6.2",
+    "advisory_id": "PYSEC-2026-87",
+    "aliases": [
+      "CVE-2026-41066",
+      "GHSA-vfmq-68hx-4jfw"
+    ],
+    "fix_versions": [
+      "6.1.0"
+    ],
+    "description": "lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE to local files",
+    "cves": [
+      "CVE-2026-41066"
+    ]
+  },
+  {
+    "id": "DEP:pyyaml:PYSEC-2020-96",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 6,
+    "end_line": 6,
+    "package": "pyyaml",
+    "version": "5.3",
+    "advisory_id": "PYSEC-2020-96",
+    "aliases": [
+      "CVE-2020-1747",
+      "GHSA-6757-jp84-gxfx"
+    ],
+    "fix_versions": [
+      "5.3.1"
+    ],
+    "description": "Improper Input Validation in PyYAML",
+    "cves": [
+      "CVE-2020-1747"
+    ]
+  },
+  {
+    "id": "DEP:pyyaml:PYSEC-2021-142",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 6,
+    "end_line": 6,
+    "package": "pyyaml",
+    "version": "5.3",
+    "advisory_id": "PYSEC-2021-142",
+    "aliases": [
+      "CVE-2020-14343",
+      "GHSA-8q59-q68h-6hv4"
+    ],
+    "fix_versions": [
+      "5.4"
+    ],
+    "description": "Improper Input Validation in PyYAML",
+    "cves": [
+      "CVE-2020-14343"
+    ]
+  },
+  {
+    "id": "DEP:requests:PYSEC-2018-28",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 7,
+    "end_line": 7,
+    "package": "requests",
+    "version": "2.19.1",
+    "advisory_id": "PYSEC-2018-28",
+    "aliases": [
+      "CVE-2018-18074",
+      "GHSA-x84v-xcm2-53pg"
+    ],
+    "fix_versions": [
+      "2.20.0"
+    ],
+    "description": "Insufficiently Protected Credentials in Requests",
+    "cves": [
+      "CVE-2018-18074"
+    ]
+  },
+  {
+    "id": "DEP:requests:PYSEC-2023-74",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 7,
+    "end_line": 7,
+    "package": "requests",
+    "version": "2.19.1",
+    "advisory_id": "PYSEC-2023-74",
+    "aliases": [
+      "CVE-2023-32681",
+      "GHSA-j8r2-6x86-q33q"
+    ],
+    "fix_versions": [
+      "2.31.0"
+    ],
+    "description": "Unintended leak of Proxy-Authorization header in requests",
+    "cves": [
+      "CVE-2023-32681"
+    ]
+  },
+  {
+    "id": "DEP:requests:PYSEC-2026-1872",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 7,
+    "end_line": 7,
+    "package": "requests",
+    "version": "2.19.1",
+    "advisory_id": "PYSEC-2026-1872",
+    "aliases": [
+      "CVE-2024-47081",
+      "GHSA-9hjg-9r4m-mvj7"
+    ],
+    "fix_versions": [
+      "2.32.4"
+    ],
+    "description": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+    "cves": [
+      "CVE-2024-47081"
+    ]
+  },
+  {
+    "id": "DEP:requests:PYSEC-2026-1873",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 7,
+    "end_line": 7,
+    "package": "requests",
+    "version": "2.19.1",
+    "advisory_id": "PYSEC-2026-1873",
+    "aliases": [
+      "CVE-2024-35195",
+      "GHSA-9wx4-h78v-vm56"
+    ],
+    "fix_versions": [
+      "2.32.0"
+    ],
+    "description": "Requests `Session` object does not verify requests after making first request with verify=False",
+    "cves": [
+      "CVE-2024-35195"
+    ]
+  },
+  {
+    "id": "DEP:requests:PYSEC-2026-2275",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 7,
+    "end_line": 7,
+    "package": "requests",
+    "version": "2.19.1",
+    "advisory_id": "PYSEC-2026-2275",
+    "aliases": [
+      "CVE-2026-25645",
+      "GHSA-gc5v-m9x4-r6x2"
+    ],
+    "fix_versions": [
+      "2.33.0"
+    ],
+    "description": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+    "cves": [
+      "CVE-2026-25645"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2022-203",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2022-203",
+    "aliases": [
+      "CVE-2022-29361"
+    ],
+    "fix_versions": [
+      "2.1.1"
+    ],
+    "description": "** DISPUTED ** Improper parsing of HTTP requests in Pallets Werkzeug v2.1.0 and below allows attackers to perform HTTP Request Smuggling using a crafted HTTP request with multiple requests included inside the body. NOTE: the vendor's position is that this behavior can only occur in unsupported configurations involving development mode and an HTTP server from outside the Werkzeug project.",
+    "cves": [
+      "CVE-2022-29361"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2023-221",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2023-221",
+    "aliases": [
+      "CVE-2023-46136",
+      "GHSA-hrfv-mqp8-q5rw"
+    ],
+    "fix_versions": [
+      "2.3.8",
+      "3.0.1"
+    ],
+    "description": "Werkzeug is a comprehensive WSGI web application library. If an upload of a file that starts with CR or LF and then is followed by megabytes of data without these characters: all of these bytes are appended chunk by chunk into internal bytearray and lookup for boundary is performed on growing buffer. This allows an attacker to cause a denial of service by sending crafted multipart data to an endpoint that will parse it. The amount of CPU time required can block worker processes from handling legitimate requests. This vulnerability has been patched in version 3.0.1.",
+    "cves": [
+      "CVE-2023-46136"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2023-57",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2023-57",
+    "aliases": [
+      "CVE-2023-23934",
+      "GHSA-px8h-6qxv-m22q"
+    ],
+    "fix_versions": [
+      "2.2.3"
+    ],
+    "description": "Incorrect parsing of nameless cookies leads to __Host- cookies bypass",
+    "cves": [
+      "CVE-2023-23934"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2023-58",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2023-58",
+    "aliases": [
+      "CVE-2023-25577",
+      "GHSA-xg9f-g7g7-2323"
+    ],
+    "fix_versions": [
+      "2.2.3"
+    ],
+    "description": "High resource usage when parsing multipart form data with many fields",
+    "cves": [
+      "CVE-2023-25577"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-1065",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-1065",
+    "aliases": [
+      "CVE-2019-14322",
+      "GHSA-j544-7q9p-6xp8"
+    ],
+    "fix_versions": [
+      "0.15.5"
+    ],
+    "description": "Pallets Werkzeug vulnerable to Path Traversal",
+    "cves": [
+      "CVE-2019-14322"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-2043",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-2043",
+    "aliases": [
+      "CVE-2024-34069",
+      "GHSA-2g68-c3qc-8985"
+    ],
+    "fix_versions": [
+      "3.0.3"
+    ],
+    "description": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain",
+    "cves": [
+      "CVE-2024-34069"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-2044",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-2044",
+    "aliases": [
+      "CVE-2026-21860",
+      "GHSA-87hc-h4r5-73f7"
+    ],
+    "fix_versions": [
+      "3.1.5"
+    ],
+    "description": "Werkzeug safe_join() allows Windows special device names with compound extensions",
+    "cves": [
+      "CVE-2026-21860"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-2045",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-2045",
+    "aliases": [
+      "CVE-2024-49766",
+      "GHSA-f9vj-2wh5-fj8j"
+    ],
+    "fix_versions": [
+      "3.0.6"
+    ],
+    "description": "Werkzeug safe_join not safe on Windows",
+    "cves": [
+      "CVE-2024-49766"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-2046",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-2046",
+    "aliases": [
+      "CVE-2025-66221",
+      "GHSA-hgf8-39gv-g3f2"
+    ],
+    "fix_versions": [
+      "3.1.4"
+    ],
+    "description": "Werkzeug safe_join() allows Windows special device names",
+    "cves": [
+      "CVE-2025-66221"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-2320",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-2320",
+    "aliases": [
+      "CVE-2026-27199",
+      "GHSA-29vq-49wr-vm6x"
+    ],
+    "fix_versions": [
+      "3.1.6"
+    ],
+    "description": "Werkzeug safe_join() allows Windows special device names",
+    "cves": [
+      "CVE-2026-27199"
+    ]
+  },
+  {
+    "id": "DEP:werkzeug:PYSEC-2026-4312",
+    "source": "pip-audit",
+    "path": "requirements.txt",
+    "line": 4,
+    "end_line": 4,
+    "package": "werkzeug",
+    "version": "0.15.3",
+    "advisory_id": "PYSEC-2026-4312",
+    "aliases": [
+      "CVE-2026-102598",
+      "GHSA-g6x2-hccm-hh4m"
+    ],
+    "fix_versions": [
+      "3.1.9"
+    ],
+    "description": "Werkzeug safe_join() allows Windows special device names",
+    "cves": [
+      "CVE-2026-102598"
+    ]
+  }
+]

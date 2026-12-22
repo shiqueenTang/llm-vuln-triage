@@ -1,0 +1,32 @@
+{"qid": "H01", "query": "how to safely pass user input to a shell command in Python subprocess", "relevant": ["CWE-78"], "acceptable": ["CWE-78", "CWE-77"]}
+{"qid": "H02", "query": "attacker controls a file name and reads files outside the reports directory", "relevant": ["CWE-22"], "acceptable": ["CWE-22", "CWE-23", "CWE-73"]}
+{"qid": "H03", "query": "loading a pickle sent by the client runs arbitrary code", "relevant": ["CWE-502"]}
+{"qid": "H04", "query": "PyYAML FullLoader arbitrary code execution with python/object/new", "relevant": ["CVE-2020-1747", "CVE-2020-14343"]}
+{"qid": "H05", "query": "server fetches a URL supplied by the user and can reach internal services", "relevant": ["CWE-918"]}
+{"qid": "H06", "query": "user passwords stored as unsalted MD5 hashes", "relevant": ["CWE-916"], "acceptable": ["CWE-916", "CWE-759", "CWE-328", "CWE-327"]}
+{"qid": "H07", "query": "API token committed in the source code", "relevant": ["CWE-798"], "acceptable": ["CWE-798", "CWE-259", "CWE-321"]}
+{"qid": "H08", "query": "redirect to a URL taken from a query parameter lets attackers send users to phishing sites", "relevant": ["CWE-601"]}
+{"qid": "H09", "query": "Jinja template is built from a string that contains user input", "relevant": ["CWE-1336"], "acceptable": ["CWE-1336", "CWE-94", "CWE-96"]}
+{"qid": "H10", "query": "query parameter echoed into an HTML page without escaping", "relevant": ["CWE-79"]}
+{"qid": "H11", "query": "TLS certificate verification turned off for an HTTPS request", "relevant": ["CWE-295"]}
+{"qid": "H12", "query": "XML parser resolves external entities and reads local files", "relevant": ["CWE-611"]}
+{"qid": "H13", "query": "regular expression with catastrophic backtracking causes denial of service", "relevant": ["CWE-1333"]}
+{"qid": "H14", "query": "multipart form with many parts exhausts server CPU in Werkzeug", "relevant": ["CVE-2023-25577", "CVE-2023-46136"]}
+{"qid": "H15", "query": "HTTP request smuggling through conflicting Transfer-Encoding headers in gunicorn", "relevant": ["CVE-2024-1135", "CVE-2024-6827"]}
+{"qid": "H16", "query": "lxml HTML Cleaner does not remove the formaction attribute", "relevant": ["CVE-2021-28957"]}
+{"qid": "H17", "query": "Werkzeug interactive debugger reachable from an attacker controlled domain", "relevant": ["CVE-2024-34069"]}
+{"qid": "H18", "query": "Flask session cookie cached by a proxy and sent to other users", "relevant": ["CVE-2023-30861", "CVE-2026-27205"]}
+{"qid": "H19", "query": "requests sends the Authorization header after an https to http redirect", "relevant": ["CVE-2018-18074"]}
+{"qid": "H20", "query": "proxy credentials leaked to the destination server", "relevant": ["CVE-2023-32681"]}
+{"qid": "H21", "query": "Jinja sandbox escape through the str.format method", "relevant": ["CVE-2019-10906", "CVE-2024-56326", "CVE-2025-27516"]}
+{"qid": "H22", "query": "safe_join accepts Windows device names such as CON or NUL", "relevant": ["CVE-2025-66221", "CVE-2026-21860", "CVE-2026-27199", "CVE-2026-102598"]}
+{"qid": "H23", "query": "eval called on a string from the HTTP request", "relevant": ["CWE-95"], "acceptable": ["CWE-95", "CWE-94"]}
+{"qid": "H24", "query": "SQL query built by string concatenation with user input", "relevant": ["CWE-89"]}
+{"qid": "H25", "query": "temporary file created with a predictable name, race condition", "relevant": ["CWE-379"], "acceptable": ["CWE-379", "CWE-367", "CWE-378", "CWE-377"]}
+{"qid": "H26", "query": "large JSON body in an unexpected encoding makes Flask use lots of memory", "relevant": ["CVE-2018-1000656", "CVE-2019-1010083"]}
+{"qid": "H27", "query": "credentials from the .netrc file leaked to a third party", "relevant": ["CVE-2024-47081"]}
+{"qid": "H28", "query": "a requests Session keeps certificate verification disabled after the first request", "relevant": ["CVE-2024-35195"]}
+{"qid": "H29", "query": "xmlattr filter lets user-controlled keys inject HTML attributes", "relevant": ["CVE-2024-22195", "CVE-2024-34064"]}
+{"qid": "H30", "query": "default lxml parser with resolve_entities reads local files", "relevant": ["CVE-2026-41066"]}
+{"qid": "H31", "query": "how do I fix cross-site scripting in a Flask response", "relevant": ["CWE-79"]}
+{"qid": "H32", "query": "mitigation for deserialization of untrusted data", "relevant": ["CWE-502"]}

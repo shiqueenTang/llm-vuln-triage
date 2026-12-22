@@ -1,0 +1,27 @@
+[project]
+name = "vulntriage"
+version = "0.1.0"
+description = "LLM agent that triages Semgrep and pip-audit findings with RAG over CWE, CVE, EPSS and KEV data, using MCP tools."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.10",
+    "pydantic>=2.7",
+    "ollama>=0.4",
+    "sqlite-vec>=0.1.6",
+    "defusedxml>=0.7",
+]
+
+[project.optional-dependencies]
+scan = ["semgrep", "pip-audit"]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

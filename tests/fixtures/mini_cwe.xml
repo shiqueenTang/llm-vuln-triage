@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Weakness_Catalog xmlns="http://cwe.mitre.org/cwe-7" Name="CWE" Version="test">
+  <Weaknesses>
+    <Weakness ID="89" Name="Improper Neutralization of Special Elements used in an SQL Command" Abstraction="Base" Status="Stable">
+      <Description>The product constructs all or part of an SQL command using externally-influenced input.</Description>
+      <Alternate_Terms><Alternate_Term><Term>SQL Injection</Term></Alternate_Term></Alternate_Terms>
+      <Common_Consequences><Consequence><Scope>Confidentiality</Scope><Impact>Read Application Data</Impact></Consequence></Common_Consequences>
+      <Potential_Mitigations><Mitigation><Phase>Implementation</Phase><Description>Use parameterized queries.</Description></Mitigation></Potential_Mitigations>
+    </Weakness>
+    <Weakness ID="78" Name="Improper Neutralization of Special Elements used in an OS Command" Abstraction="Base" Status="Stable">
+      <Description>The product builds an OS command from external input.</Description>
+    </Weakness>
+    <Weakness ID="377" Name="DEPRECATED: Insecure Temporary File" Abstraction="Class" Status="Deprecated">
+      <Description>This entry has been deprecated.</Description>
+    </Weakness>
+  </Weaknesses>
+</Weakness_Catalog>

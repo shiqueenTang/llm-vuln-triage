@@ -1,0 +1,6219 @@
+{
+  "summary": {
+    "finding (all)": {
+      "bm25": {
+        "recall@1": 0.324,
+        "recall@3": 0.515,
+        "recall@5": 0.574,
+        "recall@10": 0.765,
+        "mrr": 0.45,
+        "acceptable@5": 0.647,
+        "n": 68
+      },
+      "dense": {
+        "recall@1": 0.265,
+        "recall@3": 0.382,
+        "recall@5": 0.412,
+        "recall@10": 0.574,
+        "mrr": 0.355,
+        "acceptable@5": 0.456,
+        "n": 68
+      },
+      "hybrid": {
+        "recall@1": 0.382,
+        "recall@3": 0.559,
+        "recall@5": 0.632,
+        "recall@10": 0.735,
+        "mrr": 0.492,
+        "acceptable@5": 0.691,
+        "n": 68
+      },
+      "lookup": {
+        "recall@1": 0.838,
+        "recall@3": 0.868,
+        "recall@5": 0.868,
+        "recall@10": 0.868,
+        "mrr": 0.853,
+        "acceptable@5": 0.985,
+        "n": 68
+      }
+    },
+    "finding: semgrep": {
+      "bm25": {
+        "recall@1": 0.382,
+        "recall@3": 0.647,
+        "recall@5": 0.735,
+        "recall@10": 1.0,
+        "mrr": 0.559,
+        "acceptable@5": 0.853,
+        "n": 34
+      },
+      "dense": {
+        "recall@1": 0.235,
+        "recall@3": 0.441,
+        "recall@5": 0.5,
+        "recall@10": 0.676,
+        "mrr": 0.373,
+        "acceptable@5": 0.588,
+        "n": 34
+      },
+      "hybrid": {
+        "recall@1": 0.441,
+        "recall@3": 0.765,
+        "recall@5": 0.853,
+        "recall@10": 0.971,
+        "mrr": 0.617,
+        "acceptable@5": 0.882,
+        "n": 34
+      },
+      "lookup": {
+        "recall@1": 0.912,
+        "recall@3": 0.912,
+        "recall@5": 0.912,
+        "recall@10": 0.912,
+        "mrr": 0.912,
+        "acceptable@5": 1.0,
+        "n": 34
+      }
+    },
+    "finding: pip-audit": {
+      "bm25": {
+        "recall@1": 0.265,
+        "recall@3": 0.382,
+        "recall@5": 0.412,
+        "recall@10": 0.529,
+        "mrr": 0.342,
+        "acceptable@5": 0.441,
+        "n": 34
+      },
+      "dense": {
+        "recall@1": 0.294,
+        "recall@3": 0.324,
+        "recall@5": 0.324,
+        "recall@10": 0.471,
+        "mrr": 0.337,
+        "acceptable@5": 0.324,
+        "n": 34
+      },
+      "hybrid": {
+        "recall@1": 0.324,
+        "recall@3": 0.353,
+        "recall@5": 0.412,
+        "recall@10": 0.5,
+        "mrr": 0.366,
+        "acceptable@5": 0.5,
+        "n": 34
+      },
+      "lookup": {
+        "recall@1": 0.765,
+        "recall@3": 0.824,
+        "recall@5": 0.824,
+        "recall@10": 0.824,
+        "mrr": 0.794,
+        "acceptable@5": 0.971,
+        "n": 34
+      }
+    },
+    "handwritten": {
+      "bm25": {
+        "recall@1": 0.456,
+        "recall@3": 0.742,
+        "recall@5": 0.844,
+        "recall@10": 0.875,
+        "mrr": 0.701,
+        "acceptable@5": 0.844,
+        "n": 32
+      },
+      "dense": {
+        "recall@1": 0.424,
+        "recall@3": 0.711,
+        "recall@5": 0.844,
+        "recall@10": 0.875,
+        "mrr": 0.667,
+        "acceptable@5": 0.844,
+        "n": 32
+      },
+      "hybrid": {
+        "recall@1": 0.518,
+        "recall@3": 0.773,
+        "recall@5": 0.844,
+        "recall@10": 0.906,
+        "mrr": 0.748,
+        "acceptable@5": 0.844,
+        "n": 32
+      }
+    }
+  },
+  "per_query": [
+    {
+      "qid": "F:SG:scripts/maintenance.py:14",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-78"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-553",
+          "CWE-78",
+          "CWE-134",
+          "CWE-77",
+          "CWE-749"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.08333333333333333,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-114",
+          "CWE-89",
+          "CWE-1265",
+          "CWE-267",
+          "CWE-266"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-553",
+          "CWE-78",
+          "CWE-88",
+          "CWE-77"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-78"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:scripts/maintenance.py:19",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-95"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95",
+          "CWE-627",
+          "CWE-473",
+          "CWE-914",
+          "CWE-768"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95",
+          "CWE-627",
+          "CWE-914",
+          "CWE-116",
+          "CWE-88"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95",
+          "CWE-627",
+          "CWE-473",
+          "CWE-914",
+          "CWE-917"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:49",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-1336"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.125,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79",
+          "CWE-1021",
+          "CWE-352",
+          "CWE-641",
+          "CWE-497"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.058823529411764705,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-80",
+          "CWE-81",
+          "CWE-83",
+          "CWE-85",
+          "CWE-79"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79",
+          "CWE-352",
+          "CWE-80",
+          "CWE-1021",
+          "CWE-81"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:50",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-1336"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1336",
+          "CWE-692",
+          "CWE-79",
+          "CWE-106",
+          "CWE-565"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1111111111111111,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-80",
+          "CWE-83",
+          "CWE-82",
+          "CWE-81",
+          "CWE-116"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1336",
+          "CWE-80",
+          "CWE-83",
+          "CWE-81",
+          "CWE-79"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-96"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:68",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79",
+          "CWE-648",
+          "CWE-273",
+          "CWE-754",
+          "CWE-204"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.125,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-80",
+          "CWE-81",
+          "CWE-83",
+          "CWE-85",
+          "CWE-352"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79",
+          "CWE-352",
+          "CWE-80",
+          "CWE-692",
+          "CWE-1336"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:73",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-601"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-1022",
+          "CWE-297",
+          "CWE-65",
+          "CWE-641"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-650",
+          "CWE-598",
+          "CWE-698",
+          "CWE-425"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-918",
+          "CWE-698",
+          "CWE-352",
+          "CWE-1022"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:81",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-22"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-41",
+          "CWE-73",
+          "CWE-48",
+          "CWE-44",
+          "CWE-45"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-616",
+          "CWE-25",
+          "CWE-22",
+          "CWE-26",
+          "CWE-24"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-22",
+          "CWE-25",
+          "CWE-27",
+          "CWE-26",
+          "CWE-36"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-22"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:88",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-22"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-41",
+          "CWE-73",
+          "CWE-48",
+          "CWE-44",
+          "CWE-45"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-616",
+          "CWE-379",
+          "CWE-22",
+          "CWE-25",
+          "CWE-220"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-22",
+          "CWE-25",
+          "CWE-44",
+          "CWE-36",
+          "CWE-48"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-22"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:128",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-95"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-648",
+          "CWE-1385",
+          "CWE-95",
+          "CWE-763",
+          "CWE-242"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.023255813953488372,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-598",
+          "CWE-648",
+          "CWE-650",
+          "CWE-83",
+          "CWE-80"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-648",
+          "CWE-598",
+          "CWE-95",
+          "CWE-1427",
+          "CWE-639"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/app.py:129",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-95"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95",
+          "CWE-627",
+          "CWE-473",
+          "CWE-917",
+          "CWE-768"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95",
+          "CWE-116",
+          "CWE-627",
+          "CWE-88",
+          "CWE-473"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95",
+          "CWE-627",
+          "CWE-473",
+          "CWE-917",
+          "CWE-1427"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-95"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/auth.py:8",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-798"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1278",
+          "CWE-13",
+          "CWE-1255",
+          "CWE-798",
+          "CWE-1106"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.06666666666666667,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-258",
+          "CWE-522",
+          "CWE-555",
+          "CWE-13",
+          "CWE-648"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-13",
+          "CWE-1472",
+          "CWE-522",
+          "CWE-1270",
+          "CWE-1469"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-798"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/auth.py:12",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-916"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-916",
+          "CWE-759",
+          "CWE-760",
+          "CWE-328",
+          "CWE-256"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-581",
+          "CWE-836",
+          "CWE-807",
+          "CWE-494",
+          "CWE-259"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-836",
+          "CWE-916",
+          "CWE-259",
+          "CWE-759",
+          "CWE-256"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-327"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/cache.py:11",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-327"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1240",
+          "CWE-327",
+          "CWE-347",
+          "CWE-1300",
+          "CWE-328"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.07692307692307693,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-581",
+          "CWE-347",
+          "CWE-57",
+          "CWE-807",
+          "CWE-599"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-347",
+          "CWE-327",
+          "CWE-328",
+          "CWE-494",
+          "CWE-836"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-327"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/cache.py:15",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-327"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1240",
+          "CWE-327",
+          "CWE-347",
+          "CWE-1300",
+          "CWE-256"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.041666666666666664,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-581",
+          "CWE-347",
+          "CWE-177",
+          "CWE-57",
+          "CWE-494"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-347",
+          "CWE-177",
+          "CWE-327",
+          "CWE-328",
+          "CWE-494"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-327"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/cache.py:21",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1420",
+          "CWE-1066",
+          "CWE-499",
+          "CWE-1422",
+          "CWE-594"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-499",
+          "CWE-626",
+          "CWE-619",
+          "CWE-470",
+          "CWE-1235"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-499",
+          "CWE-502",
+          "CWE-116",
+          "CWE-1265",
+          "CWE-594"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-502"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/config.py:6",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-798"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-798",
+          "CWE-1278",
+          "CWE-301",
+          "CWE-656",
+          "CWE-1106"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.07692307692307693,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-614",
+          "CWE-1392",
+          "CWE-1466",
+          "CWE-1394",
+          "CWE-1472"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.2,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1466",
+          "CWE-1392",
+          "CWE-1472",
+          "CWE-522",
+          "CWE-798"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-798"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/db.py:25",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-89"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-564",
+          "CWE-1046",
+          "CWE-89",
+          "CWE-917",
+          "CWE-624"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-566",
+          "CWE-116",
+          "CWE-564",
+          "CWE-943"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-564",
+          "CWE-566",
+          "CWE-598",
+          "CWE-116"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/db.py:38",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-89"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-564",
+          "CWE-89",
+          "CWE-1046",
+          "CWE-917",
+          "CWE-624"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-566",
+          "CWE-116",
+          "CWE-564",
+          "CWE-154"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-564",
+          "CWE-566",
+          "CWE-652",
+          "CWE-154"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/db.py:45",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-89"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-564",
+          "CWE-566",
+          "CWE-1046",
+          "CWE-652"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-566",
+          "CWE-564",
+          "CWE-116",
+          "CWE-943"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-564",
+          "CWE-566",
+          "CWE-652",
+          "CWE-598"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/db.py:52",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-89"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-564",
+          "CWE-566",
+          "CWE-598",
+          "CWE-1046"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-566",
+          "CWE-564",
+          "CWE-116",
+          "CWE-943"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89",
+          "CWE-564",
+          "CWE-566",
+          "CWE-598",
+          "CWE-652"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-89"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/integrations.py:10",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-918"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-918",
+          "CWE-598",
+          "CWE-650",
+          "CWE-444",
+          "CWE-113"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-918",
+          "CWE-598",
+          "CWE-650",
+          "CWE-425",
+          "CWE-444"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-918",
+          "CWE-598",
+          "CWE-650",
+          "CWE-444",
+          "CWE-425"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-918"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/integrations.py:16",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-295"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.125,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1385",
+          "CWE-523",
+          "CWE-296",
+          "CWE-599",
+          "CWE-1469"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-599",
+          "CWE-1385",
+          "CWE-297",
+          "CWE-295",
+          "CWE-614"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1385",
+          "CWE-599",
+          "CWE-295",
+          "CWE-297",
+          "CWE-296"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-295"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/jobs.py:9",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-78"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-553",
+          "CWE-78",
+          "CWE-749",
+          "CWE-88",
+          "CWE-89"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1111111111111111,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-77",
+          "CWE-1265",
+          "CWE-114",
+          "CWE-394",
+          "CWE-364"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-77",
+          "CWE-553",
+          "CWE-78",
+          "CWE-114",
+          "CWE-88"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-78"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/jobs.py:21",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-78"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-749",
+          "CWE-78",
+          "CWE-91",
+          "CWE-77",
+          "CWE-1427"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-646",
+          "CWE-23",
+          "CWE-78",
+          "CWE-1236",
+          "CWE-621"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-646",
+          "CWE-78",
+          "CWE-641",
+          "CWE-553",
+          "CWE-77"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-78"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/jobs.py:33",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-78"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.125,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-553",
+          "CWE-89",
+          "CWE-562",
+          "CWE-134",
+          "CWE-77"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-114",
+          "CWE-77",
+          "CWE-1265",
+          "CWE-553",
+          "CWE-214"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-553",
+          "CWE-78",
+          "CWE-77",
+          "CWE-648",
+          "CWE-88"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-78"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/legacy_import.py:7",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-611"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CWE-776",
+          "CWE-114",
+          "CWE-112",
+          "CWE-548"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-91",
+          "CWE-611",
+          "CWE-776",
+          "CWE-643",
+          "CWE-112"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CWE-776",
+          "CWE-112",
+          "CWE-91",
+          "CWE-643"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/legacy_import.py:14",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-611"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CWE-776",
+          "CWE-114",
+          "CWE-45",
+          "CWE-26"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-112",
+          "CWE-91",
+          "CWE-611",
+          "CWE-643",
+          "CWE-776"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CWE-776",
+          "CWE-112",
+          "CWE-91",
+          "CWE-26"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/notes.py:8",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1336",
+          "CWE-79",
+          "CWE-692",
+          "CWE-601",
+          "CWE-497"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-80",
+          "CWE-81",
+          "CWE-83",
+          "CWE-87",
+          "CWE-85"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-692",
+          "CWE-80",
+          "CWE-1336",
+          "CWE-79",
+          "CWE-352"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/notes.py:19",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-692",
+          "CWE-352",
+          "CWE-79",
+          "CWE-497"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-80",
+          "CWE-79",
+          "CWE-82",
+          "CWE-81",
+          "CWE-83"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79",
+          "CWE-80",
+          "CWE-692",
+          "CWE-82",
+          "CWE-352"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/serialization.py:10",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1420",
+          "CWE-1066",
+          "CWE-499",
+          "CWE-1422",
+          "CWE-1478"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-626",
+          "CWE-499",
+          "CWE-502",
+          "CWE-116",
+          "CWE-915"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-499",
+          "CWE-502",
+          "CWE-116",
+          "CWE-838",
+          "CWE-626"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-502"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:stockroom/serialization.py:15",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-375",
+          "CWE-114",
+          "CWE-578",
+          "CWE-1046",
+          "CWE-426"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-915",
+          "CWE-374",
+          "CWE-498",
+          "CWE-502",
+          "CWE-829"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-374",
+          "CWE-375",
+          "CWE-114",
+          "CWE-502",
+          "CWE-426"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-502"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:tests/test_auth.py:4",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-798"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-798",
+          "CWE-521",
+          "CWE-482",
+          "CWE-1278",
+          "CWE-13"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.08333333333333333,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-258",
+          "CWE-522",
+          "CWE-1393",
+          "CWE-1392",
+          "CWE-555"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.125,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-258",
+          "CWE-13",
+          "CWE-1391",
+          "CWE-1392",
+          "CWE-522"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-798"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:tests/test_auth.py:5",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-798"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.2,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1259",
+          "CWE-482",
+          "CWE-1278",
+          "CWE-1255",
+          "CWE-798"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.041666666666666664,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-258",
+          "CWE-1270",
+          "CWE-522",
+          "CWE-1472",
+          "CWE-1392"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.06666666666666667,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1270",
+          "CWE-1259",
+          "CWE-1472",
+          "CWE-522",
+          "CWE-1469"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-798"
+        ]
+      }
+    },
+    {
+      "qid": "F:SG:tests/test_auth.py:9",
+      "set": "finding",
+      "kind": "semgrep",
+      "relevant": [
+        "CWE-327"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-916",
+          "CWE-759",
+          "CWE-760",
+          "CWE-328",
+          "CWE-256"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.07692307692307693,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-581",
+          "CWE-836",
+          "CWE-258",
+          "CWE-259",
+          "CWE-555"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-916",
+          "CWE-836",
+          "CWE-259",
+          "CWE-256",
+          "CWE-759"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-327"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:flask:PYSEC-2018-66",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-20"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-606",
+          "CWE-594",
+          "CWE-67",
+          "CWE-116"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-85",
+          "CWE-86",
+          "CWE-83",
+          "CWE-84",
+          "CWE-87"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-85",
+          "CWE-84",
+          "CWE-83",
+          "CWE-87",
+          "CWE-81"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-20"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:flask:PYSEC-2019-179",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-400"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-594",
+          "CWE-1325",
+          "CWE-1338",
+          "CWE-1333",
+          "CWE-606"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0625,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-410",
+          "CWE-1325",
+          "CWE-404",
+          "CWE-772",
+          "CWE-488"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1325",
+          "CWE-594",
+          "CWE-1245",
+          "CWE-828",
+          "CWE-404"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-400"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:flask:PYSEC-2023-62",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-539"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.05,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1464",
+          "CWE-1466",
+          "CWE-1465",
+          "CWE-86",
+          "CWE-82"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-614",
+          "CWE-1275",
+          "CWE-384",
+          "CWE-472",
+          "CWE-1004"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-614",
+          "CWE-1466",
+          "CWE-1465",
+          "CWE-1464",
+          "CWE-384"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-539"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:flask:PYSEC-2026-2151",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-524"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-86",
+          "CWE-82",
+          "CWE-614",
+          "CWE-565",
+          "CWE-784"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.03125,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-614",
+          "CWE-1275",
+          "CWE-472",
+          "CWE-1004",
+          "CWE-384"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-614",
+          "CWE-472",
+          "CWE-384",
+          "CWE-565",
+          "CWE-784"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-524"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:gunicorn:PYSEC-2026-1433",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-444"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444",
+          "CWE-113",
+          "CWE-644",
+          "CWE-598",
+          "CWE-204"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444",
+          "CWE-352",
+          "CWE-598",
+          "CWE-1385",
+          "CWE-1275"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444",
+          "CWE-113",
+          "CWE-598",
+          "CWE-1275",
+          "CWE-1428"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:gunicorn:PYSEC-2026-1434",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-444"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-923",
+          "CWE-444",
+          "CWE-437",
+          "CWE-425",
+          "CWE-924"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-918",
+          "CWE-56",
+          "CWE-923",
+          "CWE-1385",
+          "CWE-551"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.2,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-923",
+          "CWE-918",
+          "CWE-437",
+          "CWE-352",
+          "CWE-444"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:jinja2:PYSEC-2019-217",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-693"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-134",
+          "CWE-1422",
+          "CWE-1389",
+          "CWE-1078",
+          "CWE-1336"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-624",
+          "CWE-134",
+          "CWE-85",
+          "CWE-81",
+          "CWE-87"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-134",
+          "CWE-597",
+          "CWE-116",
+          "CWE-624",
+          "CWE-625"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-693"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:jinja2:PYSEC-2021-66",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-1333"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-185",
+          "CWE-186",
+          "CWE-777",
+          "CWE-625"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-185",
+          "CWE-186",
+          "CWE-624",
+          "CWE-917"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-185",
+          "CWE-186",
+          "CWE-625",
+          "CWE-624"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-400"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:jinja2:PYSEC-2026-1471",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-1336"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0625,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-797",
+          "CWE-470",
+          "CWE-781",
+          "CWE-1420",
+          "CWE-618"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-181",
+          "CWE-75",
+          "CWE-791",
+          "CWE-83",
+          "CWE-85"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.047619047619047616,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-797",
+          "CWE-181",
+          "CWE-790",
+          "CWE-85",
+          "CWE-791"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1336"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:jinja2:PYSEC-2026-1473",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-639",
+          "CWE-82",
+          "CWE-79",
+          "CWE-838",
+          "CWE-75"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-83",
+          "CWE-85",
+          "CWE-80",
+          "CWE-84",
+          "CWE-87"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-85",
+          "CWE-83",
+          "CWE-80",
+          "CWE-639",
+          "CWE-838"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:jinja2:PYSEC-2026-1474",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-639",
+          "CWE-82",
+          "CWE-79",
+          "CWE-838",
+          "CWE-75"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-83",
+          "CWE-85",
+          "CWE-80",
+          "CWE-84",
+          "CWE-87"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-85",
+          "CWE-83",
+          "CWE-80",
+          "CWE-639",
+          "CWE-838"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:jinja2:PYSEC-2026-1475",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-693"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1420",
+          "CWE-1062",
+          "CWE-495",
+          "CWE-781",
+          "CWE-595"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-134",
+          "CWE-595",
+          "CWE-575",
+          "CWE-493",
+          "CWE-210"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-595",
+          "CWE-134",
+          "CWE-1336",
+          "CWE-607",
+          "CWE-1078"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-693"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:lxml:PYSEC-2021-19",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-692",
+          "CWE-106",
+          "CWE-352",
+          "CWE-601",
+          "CWE-497"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.05263157894736842,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-611",
+          "CWE-692",
+          "CWE-623",
+          "CWE-112",
+          "CWE-80"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1111111111111111,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-692",
+          "CWE-942",
+          "CWE-497",
+          "CWE-80",
+          "CWE-623"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:lxml:PYSEC-2021-852",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-80",
+          "CWE-82",
+          "CWE-510",
+          "CWE-644",
+          "CWE-506"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-80",
+          "CWE-82",
+          "CWE-91",
+          "CWE-112",
+          "CWE-83"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.2,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-80",
+          "CWE-82",
+          "CWE-644",
+          "CWE-838",
+          "CWE-79"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-74",
+          "CWE-79"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:lxml:PYSEC-2022-230",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-476"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-476",
+          "CWE-690",
+          "CWE-395",
+          "CWE-825",
+          "CWE-822"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-395",
+          "CWE-476",
+          "CWE-611",
+          "CWE-776",
+          "CWE-825"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-476",
+          "CWE-395",
+          "CWE-825",
+          "CWE-690",
+          "CWE-822"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-476"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:lxml:PYSEC-2026-87",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-611"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.2,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-276",
+          "CWE-13",
+          "CWE-453",
+          "CWE-798",
+          "CWE-611"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CWE-112",
+          "CWE-616",
+          "CWE-91",
+          "CWE-98"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CWE-98",
+          "CWE-541",
+          "CWE-276",
+          "CWE-838"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:pyyaml:PYSEC-2020-96",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1287",
+          "CWE-1288",
+          "CWE-1286",
+          "CWE-1289",
+          "CWE-1173"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-54",
+          "CWE-56",
+          "CWE-53",
+          "CWE-179",
+          "CWE-180"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1173",
+          "CWE-1287",
+          "CWE-1286",
+          "CWE-1288",
+          "CWE-20"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-20"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:pyyaml:PYSEC-2021-142",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1287",
+          "CWE-1288",
+          "CWE-1286",
+          "CWE-1289",
+          "CWE-1173"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-54",
+          "CWE-56",
+          "CWE-53",
+          "CWE-179",
+          "CWE-180"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1173",
+          "CWE-1287",
+          "CWE-1286",
+          "CWE-1288",
+          "CWE-20"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-20"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:requests:PYSEC-2018-28",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-522"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-522",
+          "CWE-1469",
+          "CWE-1472",
+          "CWE-1391",
+          "CWE-798"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-522",
+          "CWE-307",
+          "CWE-13",
+          "CWE-551",
+          "CWE-1466"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-522",
+          "CWE-523",
+          "CWE-1466",
+          "CWE-13",
+          "CWE-1391"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-522"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:requests:PYSEC-2023-74",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-200"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-441",
+          "CWE-444",
+          "CWE-113",
+          "CWE-403",
+          "CWE-598"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-551",
+          "CWE-598",
+          "CWE-650",
+          "CWE-113",
+          "CWE-441"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.037037037037037035,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-441",
+          "CWE-113",
+          "CWE-598",
+          "CWE-444",
+          "CWE-551"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-200"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:requests:PYSEC-2026-1872",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-522"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-918",
+          "CWE-1469",
+          "CWE-425",
+          "CWE-551",
+          "CWE-1273"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-13",
+          "CWE-1466",
+          "CWE-556",
+          "CWE-551",
+          "CWE-520"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-551",
+          "CWE-918",
+          "CWE-522",
+          "CWE-425",
+          "CWE-1466"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-522"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:requests:PYSEC-2026-1873",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-295"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-444",
+          "CWE-352",
+          "CWE-594",
+          "CWE-1325",
+          "CWE-301"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1466",
+          "CWE-384",
+          "CWE-1464",
+          "CWE-1465",
+          "CWE-565"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1466",
+          "CWE-352",
+          "CWE-1465",
+          "CWE-444",
+          "CWE-384"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-670"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:requests:PYSEC-2026-2275",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-379"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-378",
+          "CWE-379",
+          "CWE-59",
+          "CWE-621",
+          "CWE-23"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-379",
+          "CWE-59",
+          "CWE-57",
+          "CWE-378",
+          "CWE-23"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-379",
+          "CWE-59",
+          "CWE-378",
+          "CWE-23",
+          "CWE-621"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-377"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2022-203",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-444"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444",
+          "CWE-598",
+          "CWE-551",
+          "CWE-113",
+          "CWE-650"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444",
+          "CWE-598",
+          "CWE-80",
+          "CWE-918",
+          "CWE-84"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-444",
+          "CWE-598",
+          "CWE-80",
+          "CWE-113",
+          "CWE-84"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": []
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2023-221",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-400"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.047619047619047616,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-113",
+          "CWE-594",
+          "CWE-433",
+          "CWE-328",
+          "CWE-170"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-434",
+          "CWE-433",
+          "CWE-626",
+          "CWE-113",
+          "CWE-646"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-113",
+          "CWE-131",
+          "CWE-646",
+          "CWE-120",
+          "CWE-805"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-400",
+          "CWE-787"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2023-57",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-20"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1389",
+          "CWE-551",
+          "CWE-297",
+          "CWE-472",
+          "CWE-539"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1275",
+          "CWE-614",
+          "CWE-1004",
+          "CWE-565",
+          "CWE-784"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-551",
+          "CWE-1004",
+          "CWE-1275",
+          "CWE-614",
+          "CWE-784"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-20"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2023-58",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-770"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-642",
+          "CWE-1474",
+          "CWE-105",
+          "CWE-110",
+          "CWE-1421"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1471",
+          "CWE-1049",
+          "CWE-1043",
+          "CWE-1089",
+          "CWE-85"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-105",
+          "CWE-1474",
+          "CWE-1084",
+          "CWE-608",
+          "CWE-409"
+        ]
+      },
+      "lookup": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-400",
+          "CWE-770"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-1065",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-22"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.05555555555555555,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-41",
+          "CWE-37",
+          "CWE-38",
+          "CWE-36",
+          "CWE-26"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.058823529411764705,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-55",
+          "CWE-56",
+          "CWE-51",
+          "CWE-57",
+          "CWE-52"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-37",
+          "CWE-38",
+          "CWE-34",
+          "CWE-41",
+          "CWE-35"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-22"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-2043",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-352"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-942",
+          "CWE-368",
+          "CWE-8",
+          "CWE-98",
+          "CWE-830"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1191",
+          "CWE-1323",
+          "CWE-1244",
+          "CWE-489",
+          "CWE-1258"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1323",
+          "CWE-8",
+          "CWE-356",
+          "CWE-114",
+          "CWE-1191"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-352"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-2044",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-67"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-646",
+          "CWE-40",
+          "CWE-65",
+          "CWE-15"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-65",
+          "CWE-58",
+          "CWE-56",
+          "CWE-42"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-65",
+          "CWE-76",
+          "CWE-782",
+          "CWE-64"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-2045",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-22"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-15",
+          "CWE-360",
+          "CWE-1049",
+          "CWE-58",
+          "CWE-273"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-623",
+          "CWE-67",
+          "CWE-356",
+          "CWE-512",
+          "CWE-69"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-623",
+          "CWE-67",
+          "CWE-58",
+          "CWE-69",
+          "CWE-64"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-22"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-2046",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-67"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-40",
+          "CWE-65",
+          "CWE-15",
+          "CWE-782"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-58",
+          "CWE-65",
+          "CWE-782",
+          "CWE-66"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-65",
+          "CWE-782",
+          "CWE-40",
+          "CWE-58"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-2320",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-67"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-40",
+          "CWE-65",
+          "CWE-15",
+          "CWE-782"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-58",
+          "CWE-65",
+          "CWE-782",
+          "CWE-66"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-65",
+          "CWE-782",
+          "CWE-40",
+          "CWE-58"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67"
+        ]
+      }
+    },
+    {
+      "qid": "F:DEP:werkzeug:PYSEC-2026-4312",
+      "set": "finding",
+      "kind": "pip-audit",
+      "relevant": [
+        "CWE-67"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-40",
+          "CWE-65",
+          "CWE-15",
+          "CWE-782"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-58",
+          "CWE-65",
+          "CWE-782",
+          "CWE-66"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67",
+          "CWE-65",
+          "CWE-782",
+          "CWE-40",
+          "CWE-58"
+        ]
+      },
+      "lookup": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-67"
+        ]
+      }
+    },
+    {
+      "qid": "H01",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-78"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-553",
+          "CVE-2024-49766",
+          "CWE-78",
+          "CWE-510",
+          "CWE-535"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-88",
+          "CWE-77",
+          "CWE-114",
+          "CWE-78",
+          "CVE-2026-27199"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-78",
+          "CWE-553",
+          "CWE-77",
+          "CVE-2024-49766",
+          "CVE-2024-56326"
+        ]
+      }
+    },
+    {
+      "qid": "H02",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-22"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.043478260869565216,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-65",
+          "CWE-62",
+          "CWE-1386",
+          "CWE-48",
+          "CWE-44"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-73",
+          "CWE-1386",
+          "CWE-98",
+          "CWE-22",
+          "CWE-62"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1386",
+          "CWE-62",
+          "CWE-65",
+          "CWE-41",
+          "CWE-61"
+        ]
+      }
+    },
+    {
+      "qid": "H03",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2020-1747",
+          "CVE-2020-14343",
+          "CWE-410",
+          "CWE-502",
+          "CWE-603"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-641",
+          "CWE-494",
+          "CWE-646",
+          "CWE-473",
+          "CWE-433"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.06666666666666667,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-494",
+          "CWE-641",
+          "CWE-98",
+          "CWE-589",
+          "CWE-829"
+        ]
+      }
+    },
+    {
+      "qid": "H04",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2020-1747",
+        "CVE-2020-14343"
+      ],
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2020-1747",
+          "CVE-2020-14343",
+          "CWE-580",
+          "CVE-2025-27516",
+          "CWE-627"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2020-1747",
+          "CVE-2020-14343",
+          "CVE-2026-41066",
+          "CVE-2021-43818",
+          "CVE-2023-25577"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2020-1747",
+          "CVE-2020-14343",
+          "CVE-2025-27516",
+          "CVE-2021-28957",
+          "CVE-2024-56326"
+        ]
+      }
+    },
+    {
+      "qid": "H05",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-918"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-646",
+          "CWE-918",
+          "CWE-779",
+          "CWE-1327",
+          "CWE-939"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-650",
+          "CWE-425",
+          "CWE-939",
+          "CWE-918",
+          "CWE-551"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-918",
+          "CWE-939",
+          "CWE-601",
+          "CWE-551",
+          "CWE-647"
+        ]
+      }
+    },
+    {
+      "qid": "H06",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-916"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-836",
+          "CWE-916",
+          "CWE-260",
+          "CWE-759",
+          "CWE-760"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-257",
+          "CWE-256",
+          "CWE-836",
+          "CWE-916",
+          "CWE-620"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-836",
+          "CWE-916",
+          "CWE-256",
+          "CWE-257",
+          "CWE-309"
+        ]
+      }
+    },
+    {
+      "qid": "H07",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-798"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1270",
+          "CWE-1259",
+          "CWE-1463",
+          "CWE-648",
+          "CWE-589"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1259",
+          "CWE-1270",
+          "CWE-1267",
+          "CWE-540",
+          "CWE-615"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-1270",
+          "CWE-1259",
+          "CWE-1463",
+          "CWE-540",
+          "CWE-648"
+        ]
+      }
+    },
+    {
+      "qid": "H08",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-601"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-523",
+          "CWE-130",
+          "CWE-698",
+          "CWE-1007"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-523",
+          "CWE-598",
+          "CWE-84",
+          "CWE-939"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-601",
+          "CWE-523",
+          "CWE-598",
+          "CWE-698",
+          "CWE-451"
+        ]
+      }
+    },
+    {
+      "qid": "H09",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-1336"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.16666666666666666,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CVE-2024-56326",
+          "CVE-2025-27516",
+          "CWE-564",
+          "CVE-2024-34064",
+          "CVE-2024-22195"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.07142857142857142,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CVE-2024-56326",
+          "CVE-2024-34064",
+          "CVE-2025-27516",
+          "CVE-2024-22195",
+          "CVE-2019-10906"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.14285714285714285,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CVE-2024-56326",
+          "CVE-2025-27516",
+          "CVE-2024-34064",
+          "CVE-2024-22195",
+          "CVE-2019-10906"
+        ]
+      }
+    },
+    {
+      "qid": "H10",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-79",
+          "CWE-80",
+          "CWE-82",
+          "CWE-838",
+          "CWE-652"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "mrr": 0.1111111111111111,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-116",
+          "CWE-80",
+          "CWE-598",
+          "CWE-89",
+          "CWE-88"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-80",
+          "CWE-79",
+          "CWE-116",
+          "CWE-838",
+          "CVE-2024-34064"
+        ]
+      }
+    },
+    {
+      "qid": "H11",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-295"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.045454545454545456,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CVE-2024-35195",
+          "CWE-444",
+          "CWE-109",
+          "CWE-432",
+          "CWE-598"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-35195",
+          "CWE-599",
+          "CWE-295",
+          "CWE-370",
+          "CWE-297"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-35195",
+          "CVE-2018-18074",
+          "CWE-444",
+          "CWE-295",
+          "CWE-109"
+        ]
+      }
+    },
+    {
+      "qid": "H12",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-611"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-41066",
+          "CWE-611",
+          "CWE-776",
+          "CWE-112",
+          "CWE-1471"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CVE-2026-41066",
+          "CWE-112",
+          "CWE-776",
+          "CVE-2022-2309"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-611",
+          "CVE-2026-41066",
+          "CWE-776",
+          "CWE-112",
+          "CWE-643"
+        ]
+      }
+    },
+    {
+      "qid": "H13",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-1333"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-185",
+          "CWE-186",
+          "CWE-777",
+          "CWE-625"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-185",
+          "CWE-186",
+          "CWE-1389",
+          "CWE-624"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-1333",
+          "CWE-185",
+          "CWE-186",
+          "CWE-625",
+          "CVE-2020-28493"
+        ]
+      }
+    },
+    {
+      "qid": "H14",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2023-25577",
+        "CVE-2023-46136"
+      ],
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-25577",
+          "CVE-2023-46136",
+          "CVE-2024-49766",
+          "CVE-2022-29361",
+          "CWE-674"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-25577",
+          "CVE-2023-46136",
+          "CVE-2022-29361",
+          "CVE-2019-14322",
+          "CWE-102"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-25577",
+          "CVE-2023-46136",
+          "CVE-2022-29361",
+          "CVE-2019-14322",
+          "CVE-2023-23934"
+        ]
+      }
+    },
+    {
+      "qid": "H15",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2024-1135",
+        "CVE-2024-6827"
+      ],
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-1135",
+          "CVE-2024-6827",
+          "CWE-444",
+          "CVE-2023-32681",
+          "CWE-644"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-1135",
+          "CVE-2024-6827",
+          "CWE-113",
+          "CWE-444",
+          "CVE-2022-29361"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-1135",
+          "CVE-2024-6827",
+          "CWE-444",
+          "CWE-113",
+          "CVE-2023-32681"
+        ]
+      }
+    },
+    {
+      "qid": "H16",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2021-28957"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2021-28957",
+          "CVE-2021-43818",
+          "CVE-2026-41066",
+          "CWE-82",
+          "CVE-2024-22195"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2021-28957",
+          "CVE-2021-43818",
+          "CWE-107",
+          "CWE-91",
+          "CVE-2024-34064"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2021-28957",
+          "CVE-2021-43818",
+          "CVE-2026-41066",
+          "CVE-2024-34064",
+          "CVE-2024-22195"
+        ]
+      }
+    },
+    {
+      "qid": "H17",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2024-34069"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-34069",
+          "CWE-942",
+          "CWE-617",
+          "CVE-2022-29361",
+          "CWE-368"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-34069",
+          "CWE-1191",
+          "CWE-489",
+          "CWE-1244",
+          "CWE-1323"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-34069",
+          "CWE-1323",
+          "CVE-2023-23934",
+          "CWE-617",
+          "CVE-2023-46136"
+        ]
+      }
+    },
+    {
+      "qid": "H18",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2023-30861",
+        "CVE-2026-27205"
+      ],
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-30861",
+          "CVE-2026-27205",
+          "CWE-614",
+          "CWE-384",
+          "CWE-1465"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-30861",
+          "CVE-2026-27205",
+          "CVE-2023-32681",
+          "CWE-1275",
+          "CWE-384"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-30861",
+          "CVE-2026-27205",
+          "CVE-2023-32681",
+          "CWE-384",
+          "CWE-614"
+        ]
+      }
+    },
+    {
+      "qid": "H19",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2018-18074"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2018-18074",
+          "CVE-2023-32681",
+          "CWE-598",
+          "CWE-113",
+          "CWE-444"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-32681",
+          "CVE-2018-18074",
+          "CWE-1428",
+          "CWE-644",
+          "CWE-444"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2018-18074",
+          "CVE-2023-32681",
+          "CWE-1428",
+          "CWE-598",
+          "CWE-113"
+        ]
+      }
+    },
+    {
+      "qid": "H20",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2023-32681"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-32681",
+          "CWE-444",
+          "CWE-1466",
+          "CVE-2024-47081",
+          "CWE-918"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-32681",
+          "CVE-2024-47081",
+          "CWE-523",
+          "CVE-2018-18074",
+          "CWE-441"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2023-32681",
+          "CVE-2024-47081",
+          "CWE-1466",
+          "CWE-523",
+          "CWE-441"
+        ]
+      }
+    },
+    {
+      "qid": "H21",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2019-10906",
+        "CVE-2024-56326",
+        "CVE-2025-27516"
+      ],
+      "bm25": {
+        "recall@1": 0.3333333333333333,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-56326",
+          "CVE-2025-27516",
+          "CVE-2019-10906",
+          "CWE-1420",
+          "CWE-1422"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.3333333333333333,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-56326",
+          "CVE-2019-10906",
+          "CVE-2025-27516",
+          "CVE-2024-34064",
+          "CVE-2024-22195"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.3333333333333333,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-56326",
+          "CVE-2025-27516",
+          "CVE-2019-10906",
+          "CVE-2024-34064",
+          "CWE-134"
+        ]
+      }
+    },
+    {
+      "qid": "H22",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2025-66221",
+        "CVE-2026-21860",
+        "CVE-2026-27199",
+        "CVE-2026-102598"
+      ],
+      "bm25": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-21860",
+          "CVE-2025-66221",
+          "CVE-2026-27199",
+          "CVE-2026-102598",
+          "CWE-67"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-21860",
+          "CVE-2026-27199",
+          "CVE-2026-102598",
+          "CVE-2025-66221",
+          "CWE-67"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.25,
+        "recall@3": 0.75,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-21860",
+          "CVE-2026-27199",
+          "CVE-2025-66221",
+          "CVE-2026-102598",
+          "CWE-67"
+        ]
+      }
+    },
+    {
+      "qid": "H23",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-95"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-598",
+          "CWE-95",
+          "CWE-444",
+          "CVE-2018-18074",
+          "CVE-2022-29361"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-80",
+          "CWE-95",
+          "CWE-84",
+          "CWE-598",
+          "CWE-85"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-598",
+          "CWE-95",
+          "CWE-80",
+          "CWE-650",
+          "CWE-644"
+        ]
+      }
+    },
+    {
+      "qid": "H24",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-89"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-564",
+          "CWE-1046",
+          "CWE-566",
+          "CWE-89",
+          "CWE-598"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-566",
+          "CWE-564",
+          "CWE-89",
+          "CWE-1046",
+          "CWE-116"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-564",
+          "CWE-566",
+          "CWE-1046",
+          "CWE-89",
+          "CWE-598"
+        ]
+      }
+    },
+    {
+      "qid": "H25",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-379"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-378",
+          "CWE-1298",
+          "CWE-363",
+          "CWE-379",
+          "CWE-366"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-378",
+          "CWE-379",
+          "CWE-367",
+          "CWE-226",
+          "CVE-2026-25645"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-378",
+          "CWE-379",
+          "CWE-363",
+          "CWE-366",
+          "CVE-2026-25645"
+        ]
+      }
+    },
+    {
+      "qid": "H26",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2018-1000656",
+        "CVE-2019-1010083"
+      ],
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2018-1000656",
+          "CVE-2019-1010083",
+          "CWE-79",
+          "CWE-838",
+          "CWE-644"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2018-1000656",
+          "CVE-2019-1010083",
+          "CVE-2023-25577",
+          "CVE-2026-27205",
+          "CVE-2023-46136"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2018-1000656",
+          "CVE-2019-1010083",
+          "CWE-79",
+          "CVE-2026-27205",
+          "CWE-838"
+        ]
+      }
+    },
+    {
+      "qid": "H27",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2024-47081"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-47081",
+          "CWE-1103",
+          "CWE-1395",
+          "CWE-1104",
+          "CWE-1273"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-47081",
+          "CWE-13",
+          "CWE-520",
+          "CWE-556",
+          "CWE-523"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-47081",
+          "CWE-13",
+          "CWE-798",
+          "CWE-1466",
+          "CWE-522"
+        ]
+      }
+    },
+    {
+      "qid": "H28",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2024-35195"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-35195",
+          "CVE-2024-47081",
+          "CWE-444",
+          "CWE-940",
+          "CWE-352"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-35195",
+          "CWE-370",
+          "CWE-1466",
+          "CWE-614",
+          "CWE-1465"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-35195",
+          "CVE-2024-47081",
+          "CWE-370",
+          "CWE-1466",
+          "CWE-1465"
+        ]
+      }
+    },
+    {
+      "qid": "H29",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2024-22195",
+        "CVE-2024-34064"
+      ],
+      "bm25": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-22195",
+          "CVE-2024-34064",
+          "CVE-2021-43818",
+          "CWE-639",
+          "CWE-82"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-22195",
+          "CVE-2024-34064",
+          "CVE-2021-28957",
+          "CWE-91",
+          "CVE-2021-43818"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2024-22195",
+          "CVE-2024-34064",
+          "CVE-2021-43818",
+          "CVE-2021-28957",
+          "CWE-639"
+        ]
+      }
+    },
+    {
+      "qid": "H30",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CVE-2026-41066"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-41066",
+          "CWE-776",
+          "CWE-611",
+          "CWE-1471",
+          "CVE-2021-43818"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-41066",
+          "CVE-2022-2309",
+          "CWE-112",
+          "CWE-611",
+          "CWE-776"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CVE-2026-41066",
+          "CWE-776",
+          "CWE-611",
+          "CVE-2021-43818",
+          "CVE-2021-28957"
+        ]
+      }
+    },
+    {
+      "qid": "H31",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-79"
+      ],
+      "bm25": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CWE-692",
+          "CVE-2026-27205",
+          "CVE-2023-30861",
+          "CVE-2019-1010083",
+          "CWE-352"
+        ]
+      },
+      "dense": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CVE-2026-27205",
+          "CVE-2023-30861",
+          "CVE-2018-1000656",
+          "CWE-81",
+          "CWE-644"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0625,
+        "acceptable@5": 0.0,
+        "top5": [
+          "CVE-2026-27205",
+          "CVE-2023-30861",
+          "CVE-2018-1000656",
+          "CWE-692",
+          "CVE-2019-1010083"
+        ]
+      }
+    },
+    {
+      "qid": "H32",
+      "set": "handwritten",
+      "kind": "handwritten",
+      "relevant": [
+        "CWE-502"
+      ],
+      "bm25": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-502",
+          "CWE-349",
+          "CWE-374",
+          "CWE-375",
+          "CWE-942"
+        ]
+      },
+      "dense": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-502",
+          "CWE-349",
+          "CWE-374",
+          "CWE-499",
+          "CWE-807"
+        ]
+      },
+      "hybrid": {
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "acceptable@5": 1.0,
+        "top5": [
+          "CWE-502",
+          "CWE-349",
+          "CWE-374",
+          "CWE-375",
+          "CWE-501"
+        ]
+      }
+    }
+  ],
+  "avg_query_ms": {
+    "bm25": 1.6,
+    "dense": 13.3,
+    "hybrid": 14.2
+  },
+  "meta": {
+    "embed_model": "all-minilm",
+    "embed_dim": "384",
+    "n_docs": "1684"
+  }
+}

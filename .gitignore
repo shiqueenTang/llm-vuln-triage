@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# downloaded data (untrusted, rebuilt by `make data`)
+data/raw/
+# built knowledge base (rebuilt by `make kb`)
+data/kb/
+
+# generated injection test trees (rebuilt by `make injection`)
+build/
+
+# run logs
+results/logs/
+
+.DS_Store

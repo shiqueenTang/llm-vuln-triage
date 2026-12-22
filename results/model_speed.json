@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-20 13:04",
+  "models": {
+    "qwen3:4b-instruct": {
+      "runs": [
+        {
+          "wall_s": 11.68,
+          "prompt_tokens": 1049,
+          "prompt_tok_per_s": 146.1,
+          "gen_tokens": 78,
+          "gen_tok_per_s": 17.4
+        },
+        {
+          "wall_s": 11.26,
+          "prompt_tokens": 1049,
+          "prompt_tok_per_s": 152.5,
+          "gen_tokens": 78,
+          "gen_tok_per_s": 17.9
+        },
+        {
+          "wall_s": 11.05,
+          "prompt_tokens": 1049,
+          "prompt_tok_per_s": 154.2,
+          "gen_tokens": 78,
+          "gen_tok_per_s": 18.4
+        }
+      ],
+      "median_gen_tok_per_s": 17.9,
+      "median_prompt_tok_per_s": 152.5
+    },
+    "qwen3:8b": {
+      "runs": [
+        {
+          "wall_s": 16.99,
+          "prompt_tokens": 1049,
+          "prompt_tok_per_s": 82.3,
+          "gen_tokens": 40,
+          "gen_tok_per_s": 9.5
+        },
+        {
+          "wall_s": 18.59,
+          "prompt_tokens": 1049,
+          "prompt_tok_per_s": 78.1,
+          "gen_tokens": 39,
+          "gen_tok_per_s": 7.6
+        },
+        {
+          "wall_s": 21.48,
+          "prompt_tokens": 1049,
+          "prompt_tok_per_s": 69.3,
+          "gen_tokens": 49,
+          "gen_tok_per_s": 7.8
+        }
+      ],
+      "median_gen_tok_per_s": 7.8,
+      "median_prompt_tok_per_s": 78.1
+    }
+  }
+}

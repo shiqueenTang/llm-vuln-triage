@@ -1,0 +1,45 @@
+{
+  "python": "3.13.3",
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu": "Apple M2",
+  "memory_bytes": "17179869184",
+  "sqlite": "3.49.2",
+  "packages": {
+    "semgrep": "1.190.0",
+    "pip-audit": "2.10.1",
+    "mcp": "1.29.0",
+    "pydantic": "2.14.4",
+    "ollama": "0.6.5",
+    "sqlite-vec": "0.1.9",
+    "defusedxml": "0.7.1",
+    "pytest": "9.2.0"
+  },
+  "ollama": "ollama version is 0.7.0",
+  "ollama_models": {
+    "mxbai-embed-large:latest": {
+      "id": "468836162de7",
+      "size": "669 MB"
+    },
+    "all-minilm:latest": {
+      "id": "1b226e2802db",
+      "size": "45 MB"
+    },
+    "qwen3:4b-instruct": {
+      "id": "0edcdef34593",
+      "size": "2.5 GB"
+    },
+    "qwen3:8b": {
+      "id": "500a1f067a9f",
+      "size": "5.2 GB"
+    },
+    "qwen3:4b": {
+      "id": "359d7dd4bcda",
+      "size": "2.5 GB"
+    },
+    "nomic-embed-text:latest": {
+      "id": "0a109f422b47",
+      "size": "274 MB"
+    }
+  }
+}
